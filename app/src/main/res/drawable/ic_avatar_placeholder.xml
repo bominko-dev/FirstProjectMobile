@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_avatar_placeholder.xml
+    A simple circular avatar placeholder. When a real image-loading library
+    (Glide/Coil) is added in a future phase, this will be shown while the
+    real photo loads or on error.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#4A5080" />
+</shape>

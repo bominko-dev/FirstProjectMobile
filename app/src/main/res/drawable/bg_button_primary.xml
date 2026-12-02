@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_button_primary.xml
+    Full red rounded button — used for "Get Reservation" and "Confirm $XX".
+    Corner radius is large (100dp) to create a stadium/pill shape.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/color_primary" />
+    <corners android:radius="100dp" />
+</shape>

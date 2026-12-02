@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background">#161822</color>
+    <color name="color_surface">#232635</color>
+    <color name="color_primary">#EE3E38</color>
+    <color name="color_primary_dark">#CC2F2A</color>
+    <color name="color_text_primary">#FFFFFF</color>
+    <color name="color_text_secondary">#8E93A6</color>
+
+    <color name="color_seat_available">#FFFFFF</color>
+    <color name="color_seat_reserved">#3E4359</color>
+    <color name="color_seat_selected">#EE3E38</color>
+
+    <color name="color_star">#F5C518</color>
+    <color name="color_divider">#2E3148</color>
+    <color name="color_overlay">#99000000</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

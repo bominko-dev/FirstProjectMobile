@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".Ui.Seats.SeatSelectionFragment">
+
+    <!-- 1. TOP BAR -->
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="@dimen/screen_padding_h"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_circle_surface"
+        android:padding="10dp"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="@string/cd_back"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tvScreenTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_select_seats"
+        android:textColor="@color/color_text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/btnBack"
+        app:layout_constraintBottom_toBottomOf="@id/btnBack"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/btnCalendar"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginEnd="@dimen/screen_padding_h"
+        android:background="@drawable/bg_circle_surface"
+        android:padding="10dp"
+        android:src="@drawable/ic_calendar"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="@id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 2. SCROLLABLE MIDDLE SECTION -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintBottom_toTopOf="@id/layoutBottomConfirm">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Horizontal Date Selector -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDates"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/screen_padding_h"
+                android:clipToPadding="false"
+                android:overScrollMode="never" />
+
+            <!-- Horizontal Showtime Selector -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvTimes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="@dimen/screen_padding_h"
+                android:clipToPadding="false"
+                android:overScrollMode="never" />
+
+            <!-- Curved Theater Screen Indicator Arc -->
+            <ImageView
+                android:id="@+id/ivScreenArc"
+                android:layout_width="260dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="28dp"
+                android:src="@drawable/ic_screen_arc"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tvScreenLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:text="@string/label_screen"
+                android:letterSpacing="0.2"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <!-- Theater Seat Grid with center aisle -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:paddingHorizontal="20dp">
+
+                <!-- Left Section (4 columns) -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSeatsLeft"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:overScrollMode="never"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/viewAisleGap"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Center Aisle Gap -->
+                <View
+                    android:id="@+id/viewAisleGap"
+                    android:layout_width="28dp"
+                    android:layout_height="1dp"
+                    app:layout_constraintStart_toEndOf="@id/rvSeatsLeft"
+                    app:layout_constraintEnd_toStartOf="@id/rvSeatsRight"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Right Section (4 columns) -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSeatsRight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:overScrollMode="never"
+                    app:layout_constraintStart_toEndOf="@id/viewAisleGap"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Legend Row (Available, Reserved, Selected) -->
+            <LinearLayout
+                android:id="@+id/layoutLegend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <!-- Available Indicator -->
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/seat_avaliable"
+                    android:contentDescription="@string/label_available" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="20dp"
+                    android:text="@string/label_available"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp" />
+
+                <!-- Reserved Indicator -->
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/seat_reserved"
+                    android:contentDescription="@string/label_reserved" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="20dp"
+                    android:text="@string/label_reserved"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp" />
+
+                <!-- Selected Indicator -->
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/seat_selected"
+                    android:contentDescription="@string/label_selected" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="@string/label_selected"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- 3. BOTTOM CONFIRM BAR WITH LIVE PRICE -->
+    <FrameLayout
+        android:id="@+id/layoutBottomConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/color_surface"
+        android:paddingHorizontal="@dimen/screen_padding_h"
+        android:paddingVertical="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="Confirm $0.00"
+            android:textColor="@color/color_text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    gradient_poster_bottom.xml
+    A transparent-to-#161822 vertical gradient layered on top of the
+    Detail screen hero poster. This "fades" the image into the background
+    so the title / action row sit on a clean surface with no hard edge.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@android:color/transparent"
+        android:endColor="@color/color_background"
+        android:type="linear" />
+</shape>

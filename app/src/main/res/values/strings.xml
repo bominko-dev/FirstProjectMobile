@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">CinemaBook</string>
+
+    <!-- Home -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="user_name">Sayar Phyo</string>
+    <string name="search_hint">Search movie…</string>
+    <string name="label_popular">Popular Movies</string>
+    <string name="label_categories">Categories</string>
+
+    <!-- Detail -->
+    <string name="label_synopsis">Synopsis</string>
+    <string name="label_cast">Cast</string>
+    <string name="btn_play">▶  Play</string>
+    <string name="btn_reservation">Get Reservation</string>
+    <string name="label_favorite">Add to favorites</string>
+
+    <!-- Seat Selection -->
+    <string name="title_select_seats">Select Seats</string>
+    <string name="label_screen">SCREEN</string>
+    <string name="label_available">Available</string>
+    <string name="label_reserved">Reserved</string>
+    <string name="label_selected">Selected</string>
+    <string name="btn_confirm">Confirm %1$s</string>   <!-- e.g. "Confirm $33.00" -->
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content descriptions (accessibility) -->
+    <string name="cd_avatar">User avatar</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_movie_poster">Movie poster</string>
+    <string name="cd_actor_photo">Actor photo</string>
+    <string name="seat">Theater seat</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_poster_placeholder.xml
+    Shown instead of a real movie poster while the app is UI-only.
+    A dark card with a centered film-reel icon painted in the accent color.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background fill -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#232635" />
+            <corners android:radius="@dimen/card_corner_radius" />
+        </shape>
+    </item>
+    <!-- Centered play triangle as the placeholder icon -->
+    <item
+        android:gravity="center"
+        android:width="48dp"
+        android:height="48dp">
+        <shape android:shape="oval">
+            <solid android:color="#EE3E38" />
+        </shape>
+    </item>
+</layer-list>

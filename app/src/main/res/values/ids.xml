@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="layoutDatePill" type="id" />
+    <item name="tvDayOfWeek" type="id" />
+    <item name="tvDayNumber" type="id" />
+    <item name="tvMonth" type="id" />
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_circle_surface.xml
+    Circular surface-colored background — used for the circular avatar,
+    icon buttons on the Detail screen, and the bottom-nav FAB ring.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/color_surface" />
+</shape>

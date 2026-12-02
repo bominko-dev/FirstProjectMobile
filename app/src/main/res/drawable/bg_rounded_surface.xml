@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_rounded_surface.xml
+    A rounded rectangle filled with the surface color (#232635).
+    Used for: search bar, cards, input fields.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/color_surface" />
+    <corners android:radius="@dimen/card_corner_radius" />
+</shape>
