@@ -8,7 +8,7 @@
     android:background="@color/color_background"
     android:paddingHorizontal="@dimen/screen_padding_h"
     android:paddingTop="20dp"
-    tools:context=".Ui.Downloads.DownloadsFragment">
+    tools:context=".presentation.downloads.DownloadsFragment">
 
     <TextView
         android:layout_width="wrap_content"

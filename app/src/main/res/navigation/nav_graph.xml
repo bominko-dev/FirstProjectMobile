@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.example.firstprojectmobile.Ui.Home.HomeFragment"
+        android:name="com.example.firstprojectmobile.presentation.home.HomeFragment"
         android:label="HomeFragment"
         tools:layout="@layout/fragment_home">
         <action
@@ -21,7 +21,7 @@
 
     <fragment
         android:id="@+id/exploreFragment"
-        android:name="com.example.firstprojectmobile.Ui.Explore.ExploreFragment"
+        android:name="com.example.firstprojectmobile.presentation.explore.ExploreFragment"
         android:label="ExploreFragment"
         tools:layout="@layout/fragment_explore">
         <action
@@ -35,7 +35,7 @@
 
     <fragment
         android:id="@+id/navDownloads"
-        android:name="com.example.firstprojectmobile.Ui.Downloads.DownloadsFragment"
+        android:name="com.example.firstprojectmobile.presentation.downloads.DownloadsFragment"
         android:label="DownloadsFragment"
         tools:layout="@layout/fragment_downloads">
         <action
@@ -49,13 +49,13 @@
 
     <fragment
         android:id="@+id/navProfile"
-        android:name="com.example.firstprojectmobile.Ui.Profile.ProfileFragment"
+        android:name="com.example.firstprojectmobile.presentation.profile.ProfileFragment"
         android:label="ProfileFragment"
         tools:layout="@layout/fragment_profile" />
 
     <fragment
         android:id="@+id/detailFragment"
-        android:name="com.example.firstprojectmobile.Ui.Details.DetailFragment"
+        android:name="com.example.firstprojectmobile.presentation.detail.DetailFragment"
         android:label="DetailFragment"
         tools:layout="@layout/fragment_detail">
         <argument
@@ -73,7 +73,7 @@
 
     <fragment
         android:id="@+id/seatSelectionFragment"
-        android:name="com.example.firstprojectmobile.Ui.Seats.SeatSelectionFragment"
+        android:name="com.example.firstprojectmobile.presentation.seats.SeatSelectionFragment"
         android:label="SeatSelectionFragment"
         tools:layout="@layout/fragment_seat_selection">
         <argument
@@ -83,7 +83,7 @@
     </fragment>
     <activity
         android:id="@+id/introActivity"
-        android:name="com.example.firstprojectmobile.Ui.IntroActivity"
+        android:name="com.example.firstprojectmobile.presentation.intro.IntroActivity"
         android:label="activity_intro"
         tools:layout="@layout/activity_intro" />
 </navigation>
